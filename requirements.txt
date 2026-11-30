@@ -3,11 +3,16 @@
 
 # Datos y modelado
 numpy==2.4.6
-pandas==3.1.1
-scikit-learn==1.9.1
+# pandas 3.0.3 y scikit-learn 1.6.1: versiones que Windows Smart App Control permite cargar en este equipo
+# (pandas 3.1.1 y scikit-learn 1.9.1 quedaron bloqueadas)
+pandas==3.0.3
+scikit-learn==1.6.1
 matplotlib==3.11.2
 seaborn==0.13.2
 statsmodels==0.15.0
+lightgbm==4.7.0
+xgboost==3.2.0
+pyarrow==26.0.1
 
 # Notebooks
 ipython==9.18.1

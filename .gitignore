@@ -8,6 +8,8 @@
 *.zip
 # Excepción: las tablas de traducción ruso -> español sí se versionan (las usa el notebook)
 !/references/*.csv
+# Excepción: el archivo de predicciones sobre test.csv es un entregable del proyecto 2 (notebook 05)
+!/reports/predicciones_test.csv
 
 # Jupyter
 .ipynb_checkpoints/
